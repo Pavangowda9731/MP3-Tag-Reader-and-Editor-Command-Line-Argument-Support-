@@ -1,0 +1,51 @@
+MP3 Tag Reader and Editor (Command-Line Argument Support)
+
+Author : Pavan Kumar AS
+
+Overview:
+
+This is a command-line MP3 Tag Reader and Editor written in C. It supports viewing and editing ID3v2.3 metadata tags from MP3 files using command-line arguments. The program allows users to specify operations and tags directly via arguments, making it suitable for quick, scriptable use.
+
+Features:
+
+View metadata tags of an MP3 file via command-line.
+
+Edit supported tags directly using command-line options.
+
+Supported tags: Title, Artist, Album, Year, Composer, Genre.
+
+Validates MP3 files and ID3 tag versions before editing.
+
+Safely updates MP3 files via temporary file replacement.
+
+Provides a help menu explaining usage of commands and options.
+
+Supports only ID3v2.3 version tags.
+
+Usage
+View tags: -->> ./a.out -v <mp3_filename>
+
+Edit a tag: -->> ./a.out -e <mp3_filename> <tag_option> <new_value>
+
+
+where <tag_option> can be:
+
+-t for Title
+
+-a for Artist
+
+-A for Album
+
+-y for Year
+
+-c for Composer
+
+-g for Genre
+
+Example:
+
+./a.out -e song.mp3 -t "New Song Title"
+
+Help:
+
+./a.out -help
